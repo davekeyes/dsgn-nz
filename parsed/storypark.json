@@ -1,0 +1,78 @@
+[
+  {
+    "type": "title",
+    "name": "Storypark",
+    "tagline": "Supporting early childhood educators"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/c449c743-fced-4148-9405-d01fd84206f6/sp_stories.png",
+    "caption": "",
+    "href": null,
+    "local": "images/storypark/sp_stories.png"
+  },
+  {
+    "type": "text",
+    "text": "Senior product designer 2021 - 2024 Web, iOS, and some Android Discovery - concepts - prototypes Figma"
+  },
+  {
+    "type": "text",
+    "text": "It has been hugely rewarding to work on tools specifically to help those working with children. Supporting children’s learning. Really appreciated the pedagogical expertise in house, the opportunities to connect with foremost academics, and the frequent visits and calls with incredible educators. Teamed with product managers, devs, pedagogical experts and lots of customers. Discovery research and customer interviews to understand educator issues in NZ, AU & Canada. Prototyping to test, refine and flesh out solutions. Responsive web, iOS and Android."
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/158ad405-3868-411e-aa6f-4fe5a1703c96/sp_intro.png",
+    "caption": "Educators record and check various routines each day. Making sure every child is supported.",
+    "href": null,
+    "local": "images/storypark/sp_intro.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/f07c28c7-deb1-4288-93a0-06e2e9947f1e/sp_create.png",
+    "caption": "Quick actions to create new learning documentation, comms, or routine records.",
+    "href": null,
+    "local": "images/storypark/sp_create.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/5ee051e8-d28e-4bb2-8b3a-05fe4e8ac72e/sp_nav.png",
+    "caption": "Standardising navigation across Android and iOS, educator and family apps.",
+    "href": null,
+    "local": "images/storypark/sp_nav.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/b9692cdf-53c3-4031-9a7b-820e727ab4bb/sp_attendance.png",
+    "caption": "Creating and monitoring child attendance records, providing easy oversight for all staff, showing who is where within a service.",
+    "href": null,
+    "local": "images/storypark/sp_attendance.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/1ceed5bf-b943-44d2-9997-9e5d310d3e22/Families+absence+notification+app+alert.png",
+    "caption": "Being clear when recording child absences.",
+    "href": null,
+    "local": "images/storypark/Families_absence_notification_app_alert.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/ea3a00d4-abd6-42cd-960e-38fc421029a9/sp_incidents.png",
+    "caption": "Recording and reporting on all manner of child incidents, with admin oversight and parent notifications.",
+    "href": null,
+    "local": "images/storypark/sp_incidents.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/233ca728-a23c-4f87-9f4d-13685e692a53/sp_storiesbig.png",
+    "caption": "Creating a comfortable practical tool for educators to write and share learning stories about childrens’ experiences and development.",
+    "href": null,
+    "local": "images/storypark/sp_storiesbig.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/c8a10d81-7a8f-4fc6-a6a1-8148eb0256ee/sp_icons.png",
+    "caption": "Some iconography (with a Streamline icon foundation) customising a little or a lot to fit our purposes, size and style.",
+    "href": null,
+    "local": "images/storypark/sp_icons.png"
+  }
+]

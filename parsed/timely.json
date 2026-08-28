@@ -1,0 +1,50 @@
+[
+  {
+    "type": "title",
+    "name": "Timely",
+    "tagline": "Appointment bookings and point of sale"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/d8c7ea10-63a5-490a-8292-2d1d657e2413/timely_pos.png",
+    "caption": "",
+    "href": null,
+    "local": "images/timely/timely_pos.png"
+  },
+  {
+    "type": "text",
+    "text": "Senior product designer 2018 - 2021 Web Concepts - storyboards - prototypes Sketch"
+  },
+  {
+    "type": "text",
+    "text": "A passionate and familial team, with a wonderfully matured remote working culture. The customer base was very new to me, so it was massively rewarding to engage with lots of customer visits to understand the pace and breadth of demands they face. Evolving an appointment & business management web app. Collaborating with product owners, agile dev teams, sales, success and customers themselves. Overarching IA plans, iterating on UX learnings, lifting UI and brand approaches, extensive feature work, promoting responsive & mobile web approach, creating design component libraries."
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/fd5f715a-c321-44f7-b7a9-b3a9765b7909/timely_mobproducts.png",
+    "caption": "Fresh on the heels of appointment bookings and stock management, getting into the checkout/sales flows.",
+    "href": null,
+    "local": "images/timely/timely_mobproducts.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/2dabc652-3d86-4391-af9f-4ccff3160b38/timely_payment.png",
+    "caption": "Lots of tasty sales nuance, around pricing, payment types, discounts, saved cards, shop credit, reward schemes, etc.",
+    "href": null,
+    "local": "images/timely/timely_payment.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/91d9974d-ff2e-4334-9b16-d08b58edc107/timely_calendar.png",
+    "caption": "Hah, I wish I had a ‘before’ shot here.",
+    "href": null,
+    "local": "images/timely/timely_calendar.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/4e4cf801-81e0-4798-b71c-e6d7659d950c/timely_insight.png",
+    "caption": "First steps toward clarifying reporting into insights.",
+    "href": null,
+    "local": "images/timely/timely_insight.png"
+  }
+]

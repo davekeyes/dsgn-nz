@@ -1,0 +1,64 @@
+[
+  {
+    "type": "title",
+    "name": "Atomic",
+    "tagline": "Web based design & prototyping tool."
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/7382abf1-a715-4bc6-9015-82642abc8686/05.png",
+    "caption": "",
+    "href": null,
+    "local": "images/atomic/05.png"
+  },
+  {
+    "type": "text",
+    "text": "Lead product designer 2016 - 2018 Web Concepts - prototypes - assets Atomic, Sketch"
+  },
+  {
+    "type": "text",
+    "text": "Working fast in a small but inspiring team on a well loved tool. Extensive interaction design and prototyping, forming concepts, rounding out briefs, UI, IA, shaping pattern libraries, conducting user interviews. Everyone mucked in, so I was also working on some atomic.io web design, illustration, regular community newsletters, and customer support. Note: Atomic.io subsequently pivoted to become a successful in-app messaging platform."
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/bedde637-e383-466f-b837-38cd6119aea2/01.png",
+    "caption": "First stages of component libraries.",
+    "href": null,
+    "local": "images/atomic/01.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/7a3ed625-711d-4bcc-8e0a-d63e71a85f28/02.png",
+    "caption": "Managing workspaces.",
+    "href": null,
+    "local": "images/atomic/02.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/666a05fd-56ad-4919-82b5-86c2815f7d7e/03.png",
+    "caption": "Sweet ability to prototype with customisable and interactive form elements.",
+    "href": null,
+    "local": "images/atomic/03.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/ce63f4ee-300d-4dbd-b6f3-a61b0db72402/04.png",
+    "caption": "Laying out and iterating on Atomic’s design and prototyping panels, using Atomic.",
+    "href": null,
+    "local": "images/atomic/04.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/661c8e39-edce-4db4-9754-c17e5e7d2095/06.png",
+    "caption": "Flow examples.",
+    "href": null,
+    "local": "images/atomic/06.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/fea1bd01-f792-4111-b211-da31d4256302/07.png",
+    "caption": "",
+    "href": null,
+    "local": "images/atomic/07.png"
+  }
+]

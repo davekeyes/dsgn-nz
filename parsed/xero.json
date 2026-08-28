@@ -1,0 +1,50 @@
+[
+  {
+    "type": "title",
+    "name": "Xero",
+    "tagline": "SMB finance & accounting practice management."
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/dcd76ec0-0ac5-432d-8192-ed22ca4e5fbb/xero+practice+manager+jobs.png",
+    "caption": "",
+    "href": null,
+    "local": "images/xero/xero_practice_manager_jobs.png"
+  },
+  {
+    "type": "text",
+    "text": "Lead product designer 2009 - 2013 Web Concepts - storyboards - prototypes Flash, Illustrator, Photoshop, InVision"
+  },
+  {
+    "type": "text",
+    "text": "Joined during the early days of Xero, working to demystify entrenched financial processes. Strong focus on fast iteration with full fidelity storyboarding (controversially but very successfully using Adobe Flash). Grew to become the lead product designer with a superb team of 4 local and 7 remote product designers. Collaborating to maintain good comms, culture, style and standards, forming Xero’s first pattern library, and allowing each new app & feature to evolve. Always hands on with project work, collaborating with product owners, analysts, devs, testing, customer care, docs, on concepts, hi-fi wireframes, storyboards, UI, and testing."
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/60303a75-334d-4b9d-a8c8-7b9a39c54077/xero+personal.png",
+    "caption": "Great times exploring how to usefully auto categorise and visualise personal finances.",
+    "href": null,
+    "local": "images/xero/xero_personal.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/078bcd7b-eb23-4da8-b201-6203b84ea9c2/xero+practice+manager+practice.png",
+    "caption": "Big plans connecting the whole accounting practice pipeline, from leads, to quotes, to job management, report creation, time management …",
+    "href": null,
+    "local": "images/xero/xero_practice_manager_practice.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/97bc285f-3b36-4328-8864-7cf4cf88f710/xero+practice+manager+tax.png",
+    "caption": "Lots of time in financial report creation. Here as part of practice management, but also the early Xero smart reporting framework.",
+    "href": null,
+    "local": "images/xero/xero_practice_manager_tax.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/89619df6-c23a-44a5-bd07-6588e46be980/xero+payroll.png",
+    "caption": "Clear and flexible payroll creation through to employee payroll views.",
+    "href": null,
+    "local": "images/xero/xero_payroll.png"
+  }
+]

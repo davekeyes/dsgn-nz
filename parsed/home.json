@@ -1,0 +1,71 @@
+[
+  {
+    "type": "title",
+    "name": "Haere mai. I’m Dave.",
+    "tagline": ""
+  },
+  {
+    "type": "text",
+    "text": "I’m a designer based in beautiful Te Awa Kairangi ki Tai Lower Hutt, Aotearoa New Zealand, and driven by a need to help people. For over 20 years I’ve been hands-on crafting web and mobile experiences that cut out confusion, save time, and deliver satisfying, respectful solutions for millions of users. Get in touch and let’s chat - Email / Linkedin"
+  },
+  {
+    "type": "text",
+    "text": "My product design approach is summarised as Discovery - Understanding the needs, drivers and ability of customers, the team, and the business. Collaboration - Teamwork at every step, engaging with customers & experts, rationalising, prototyping, and testing. Progress - Balancing future plans with releasing the next meaningful step now. Always iterating and always learning."
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/9d6b5c53-7c67-4670-a921-b6d045982872/sample_vn.png",
+    "caption": "",
+    "href": "/volition",
+    "local": "images/home/sample_vn.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/de270176-9ca6-4e39-a337-078be3e7b096/sample_vy.png",
+    "caption": "",
+    "href": "/volley",
+    "local": "images/home/sample_vy.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/291c85a6-a631-48b1-8be9-b55333940100/sample_sp.png",
+    "caption": "",
+    "href": "/storypark",
+    "local": "images/home/sample_sp.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/1739183620609-ZA4FC2WOI3IWX35Q4W2S/sample_timely.png",
+    "caption": "",
+    "href": "/timely",
+    "local": "images/home/sample_timely.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/1739183654267-BAC56Y1D61XJRQF0WVQH/sample_bnz.png",
+    "caption": "",
+    "href": "/bnz",
+    "local": "images/home/sample_bnz.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/1739183640907-SNGKK56PJ8G0RBS3TXMT/sample_atomic.png",
+    "caption": "",
+    "href": "/atomic",
+    "local": "images/home/sample_atomic.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/1739183669761-AR0KWOVDK1PUA4PRX1AL/sample_xero.png",
+    "caption": "",
+    "href": "/xero",
+    "local": "images/home/sample_xero.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/6beb9346-6415-4bc9-a9e6-133c9f5e1f73/sample_more.png",
+    "caption": "",
+    "href": "/more",
+    "local": "images/home/sample_more.png"
+  }
+]

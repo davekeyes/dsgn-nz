@@ -1,0 +1,43 @@
+[
+  {
+    "type": "title",
+    "name": "Volley",
+    "tagline": "Simple cardless payments via open banking."
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/dc72f3cf-c8df-4dc3-a391-3f7f697541b0/vy_01.png",
+    "caption": "",
+    "href": null,
+    "local": "images/volley/vy_01.png"
+  },
+  {
+    "type": "text",
+    "text": "Senior product designer 2025 Web, SDK and iOS Concepts - prototypes Figma"
+  },
+  {
+    "type": "text",
+    "text": "A pleasure working through these projects with the Volley folks. They’re very well prepared and wonderfully open to talking through usability ideas and approaches - resulting in some very comfortable, clear, and quick interactions."
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/5b62af15-c896-4afb-8bd9-7041cfb7c529/vy_02.png",
+    "caption": "Some payments require your contact details, and your address.",
+    "href": null,
+    "local": "images/volley/vy_02.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/502249cf-7421-4587-a926-4f5d57218361/vy_03.png",
+    "caption": "",
+    "href": null,
+    "local": "images/volley/vy_03.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/eef74947-b260-4976-8997-6997d675d5c4/vy_04.png",
+    "caption": "Itemised payment details …",
+    "href": null,
+    "local": "images/volley/vy_04.png"
+  }
+]

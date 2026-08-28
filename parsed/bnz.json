@@ -1,0 +1,71 @@
+[
+  {
+    "type": "title",
+    "name": "Bank of New Zealand",
+    "tagline": "YouMoney personal online banking"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/ed605d7f-1103-41b6-9245-4d73367bd2df/bnz_list_drag.png",
+    "caption": "",
+    "href": null,
+    "local": "images/bnz/bnz_list_drag.png"
+  },
+  {
+    "type": "text",
+    "text": "Senior designer 2013 - 2016 Web Concepts - storyboards - prototypes Illustrator, Photoshop, InVision"
+  },
+  {
+    "type": "text",
+    "text": "A learning journey from working on a highly targeted and successful project helping 18-35 yr olds become more engaged with their finances… to that youth focus approach becoming the BNZ personal banking experience for all. For better and worse. Nominally leading the UX and Design of personal online banking on web with a great small design team, although principally hands on with project work. Very much embedded with the agile product owners, devs and testing teams for great collaboration and bouncing of ideas, plus amazingly regular chats with diverse customers for insight."
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/f2968367-f674-4416-9392-bafcab9050aa/bnz_full_listview.png",
+    "caption": "Many different financial products supported, each with their own flavour and related key piece of data to present in overview.",
+    "href": null,
+    "local": "images/bnz/bnz_full_listview.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/2f1ccae8-9b4d-46a2-94a8-044e994dd032/bnz+goals.png",
+    "caption": "Progression for account balance goals.",
+    "href": null,
+    "local": "images/bnz/bnz_goals.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/e4e9b943-6e6e-4adc-9f98-9aa85d453e77/bnz_insights.png",
+    "caption": "Exploring variables for visual data insights on accounts.",
+    "href": null,
+    "local": "images/bnz/bnz_insights.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/32fbf042-90b9-4acd-aa51-e51172c4a504/Frame+1899.png",
+    "caption": "Insights to sit alongside account transaction views.",
+    "href": null,
+    "local": "images/bnz/Frame_1899.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/dcb3a963-765d-401c-8cb0-8549d4c91851/bnz_menu+nav.png",
+    "caption": "So many discussions around the navigation menu.",
+    "href": null,
+    "local": "images/bnz/bnz_menu_nav.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/d23ef80f-7858-4ad5-8f2f-b182e1abe6db/bnz_groupaccs.png",
+    "caption": "Ideas around being able to drag and drop to create your own groups of accounts.",
+    "href": null,
+    "local": "images/bnz/bnz_groupaccs.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/7f96424c-90ea-4e0f-856a-1653fee8a851/bnz_cards+2.png",
+    "caption": "Managing which of your accounts are active on your bank cards.",
+    "href": null,
+    "local": "images/bnz/bnz_cards_2.png"
+  }
+]

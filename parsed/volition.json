@@ -1,0 +1,85 @@
+[
+  {
+    "type": "title",
+    "name": "VOLITION",
+    "tagline": "Supported decision making for disabled people"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/68cca40b-a6e8-4c64-96f8-c56eb70825cd/vn_01_onboard.png",
+    "caption": "",
+    "href": null,
+    "local": "images/volition/vn_01_onboard.png"
+  },
+  {
+    "type": "text",
+    "text": "Senior product designer 2025 onwards Web, iOS, and some Android Discovery - concepts - prototypes Figma"
+  },
+  {
+    "type": "text",
+    "text": "Working with an inspiring team at Volition to create a tool for disabled people to record their preferences in life. A living record to inform regular, occasional and one off supporters on how the person wants to be supported. The person being supported retains self-determination and is the Decision Maker in their own life. Big focus on usability, accessibility, contrast (without being stark), using plain english, with user testing and purpose driven reviews."
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/990424cc-f0ad-40cf-a222-14c0f827562f/vn_02_main.png",
+    "caption": "A clear legible library for a person to communicate preferences and goals, to work through with their supporters.",
+    "href": null,
+    "local": "images/volition/vn_02_main.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/cc8afabf-5c41-4716-b2b0-ef7380171121/vn_03_pref.png",
+    "caption": "A look at the ‘add preference’ step, and the resulting preference view.",
+    "href": null,
+    "local": "images/volition/vn_03_pref.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/5b9d7d2e-828b-4676-b6be-4edfb7903bc0/vn_04_goal.png",
+    "caption": "A look at the ‘add a goal’ step, and the resulting goal views.",
+    "href": null,
+    "local": "images/volition/vn_04_goal.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/d6d84da3-a1af-47c5-b0b6-a16a97d3fccc/vn_05_categories.png",
+    "caption": "Within 6 broad high level categories, 6 relatable topics … which get auto-suggested by the system based on that details the person adds to a new record.",
+    "href": null,
+    "local": "images/volition/vn_05_categories.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/9839f425-72ef-4e35-8042-f210ea26241d/vn_06_library.png",
+    "caption": "Library overview, view of topics within a category, and view of records within a topic. Records can be assigned to as many topics as wanted, however the person likes.",
+    "href": null,
+    "local": "images/volition/vn_06_library.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/62ccb7d0-72ae-45f6-9454-c925cb4a9efb/vn_07_prompts.png",
+    "caption": "A range of prompts for new preference or goal records.",
+    "href": null,
+    "local": "images/volition/vn_07_prompts.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/5290617e-ef5c-4104-aa5f-19247ff69f8c/vn_08_supporter.png",
+    "caption": "A supporter's view of volition: A list of people being supported, and clear access to their preferences, etc.",
+    "href": null,
+    "local": "images/volition/vn_08_supporter.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/81e07ceb-42fc-48f8-b8eb-a52a095bc4d2/vn_09_supporterprompt.png",
+    "caption": "Supporters able to see prompts for the people they are supporting. Encouraged to add their perspective.",
+    "href": null,
+    "local": "images/volition/vn_09_supporterprompt.png"
+  },
+  {
+    "type": "image",
+    "src": "https://images.squarespace-cdn.com/content/v1/5d02030840040300012acb83/32a57fb9-83b3-4cb9-a401-aab24e9202cb/vn_10_orgbasics.png",
+    "caption": "Support Provider organisations can invite clients and suggest staff supporters.",
+    "href": null,
+    "local": "images/volition/vn_10_orgbasics.png"
+  }
+]
